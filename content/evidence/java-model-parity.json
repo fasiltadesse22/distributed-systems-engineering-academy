@@ -231,5 +231,33 @@
         "POL-01–POL-10 unresolved"
       ]
     }
+  ],
+  "invariantEnforcement": [
+    {
+      "id": "lesson111-local-enforcement",
+      "lesson": "1.1.11",
+      "classification": "executed_java_local_application_plus_pure_simulated_cross_state",
+      "javaCommit": "ccd59f7806e7d4c14dedd05c652d6dadad57c173",
+      "javaRun": "https://github.com/fasiltadesse22/food-ordering-platform-new/actions/runs/46887542352",
+      "sourcePaths": [
+        "src/main/java/com/academy/foodordering/domain/OrderIntakeInvariants.java",
+        "src/main/java/com/academy/foodordering/application/PlaceOrderService.java",
+        "src/main/java/com/academy/foodordering/application/simulation/LocalCompositionInvariants.java",
+        "src/main/java/com/academy/foodordering/application/simulation/LocalCompositionSimulation.java",
+        "docs/engineering/LESSON_1_1_11_INVARIANT_ENFORCEMENT_CONTRACT.md"
+      ],
+      "testPaths": [
+        "src/test/java/com/academy/foodordering/domain/OrderIntakeInvariantsTest.java",
+        "src/test/java/com/academy/foodordering/application/simulation/LocalCompositionInvariantsTest.java",
+        "src/test/java/com/academy/foodordering/application/simulation/InvariantCounterexampleIntegrationTest.java"
+      ],
+      "limitations": [
+        "Direct in-memory repository writes bypass application quotation checker",
+        "One JVM only; no global intent dedup",
+        "All merchant/payment state is classroom-only and unauthenticated",
+        "No database, SQL constraints, transactions, restart durability, provider faults, or distributed guarantees",
+        "Commercial POL-01–POL-10 remain unresolved"
+      ]
+    }
   ]
 }
