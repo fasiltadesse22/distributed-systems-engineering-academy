@@ -1,20 +1,20 @@
-# Current Academy Architecture — Through Lesson 1.1.10
+# Current Academy Architecture — Through Lesson 1.1.11 (feature implementation, pending academy CI)
 
 **Purpose:** current capabilities, data ownership and non-guarantees. This is not a copy of the full manuscripts, an ADR or an historical checkpoint.
 
-**Current lesson implementation:** academy feature merge `b660026e24bb3ad6c9b8070635aa334d8228b641`; Java source implementation remains `c7d3e2d741883b1aba5fcd1e51f4275ef48344ea` because this lesson is Type C, with Java ADR 0002 merge `8ad83fca330e517563bead38e39cb59da42306da` and documentary checkpoint merge `7179bc45432c1134db5072dc0058a597c1e66d05`. [Lesson 1.1.10 checkpoint](../../checkpoints/LESSON_1_1_10.md) owns the exact CI and final release evidence. [Lesson 1.1.9 checkpoint](../../checkpoints/LESSON_1_1_9.md) remains historical. The [Lesson 1.1.8 checkpoint](../../checkpoints/LESSON_1_1_8.md) and [earlier governance checkpoint](../../checkpoints/PRE_1_1_8_ACADEMY_ARCHITECTURE_STABILIZATION.md) remain historical. Revalidate both latest `main` SHAs before future execution.
+**Current evidence:** academy 1.1.10 freeze `2f748e99596303e0f8bc0a08ccd311aa72813aa1`; new Java 1.1.11 Type A source merge `ccd59f7806e7d4c14dedd05c652d6dadad57c173` ([89 JUnit and HTTP CI](https://github.com/fasiltadesse22/food-ordering-platform-new/actions/runs/46887542352)). The 1.1.11 academy integration is under CI; verify academy merge before declaring it completed. [Lesson 1.1.10 checkpoint](../../checkpoints/LESSON_1_1_10.md) owns the exact CI and final release evidence. [Lesson 1.1.9 checkpoint](../../checkpoints/LESSON_1_1_9.md) remains historical. The [Lesson 1.1.8 checkpoint](../../checkpoints/LESSON_1_1_8.md) and [earlier governance checkpoint](../../checkpoints/PRE_1_1_8_ACADEMY_ARCHITECTURE_STABILIZATION.md) remain historical. Revalidate both latest `main` SHAs before future execution.
 
 ## Actual modules and authoritative sources
 
 | Layer | Source | Role and authority |
 |---|---|---|
 | Learning scope | `docs/roadmap/MASTER_ROADMAP_V1.md` and `content/cluster-1.1/blueprint.json` | 19-phase/93-cluster roadmap; 20 planned lessons in Cluster 1.1 |
-| Full canonical text | `content/lessons/1.1.1.md` through `1.1.10.md` | Ten manuscripts (218 sections); earlier nine untouched, independent of React |
+| Full canonical text | `content/lessons/1.1.1.md` through `1.1.11.md` | Eleven manuscripts (260 sections); earlier ten untouched, independent of React |
 | Authored registry | `src/lessons/registry.tsx` | One typed authored catalog with editorial labels, stable topic IDs, old numerical link identity, lab source anchors and build-time component path references |
 | Source-fidelity baseline | `content/coverage/manuscript-baselines.json` | Git blob SHA of each original manuscript; changes require deliberate source review |
 | Blueprint trace | `content/coverage/cluster-1.1-authored.json` | Structural pointers to existing topics/tests, **not proof of pedagogical adequacy** |
 | React reader | `src/lessons/shared/TextbookReader.tsx` | Continuous source rendering and exact topic/lab placement; original text accessible |
-| Lesson visuals | `src/lessons/lesson111/` … `lesson1110/` | Domain-specific diagrams, scenarios and prediction models; NOT Java execution |
+| Lesson visuals | `src/lessons/lesson111/` … `lesson1111/` | Domain-specific diagrams, scenarios and prediction models; NOT Java execution |
 | Application shell | `src/App.tsx`, `src/components/CourseOutline.tsx` | One Chapter → Lesson → Topic sidebar and hash router |
 | Java evidence | `content/evidence/java-model-parity.json` and pinned source/CI URLs | Reviewed scenario correspondence only; NO Java runtime is executed in academy CI |
 | CI / quality | `scripts/check-content.mjs`, `scripts/check-academy-governance.mjs`, `scripts/check-progress-governance.mjs`, Vitest, Playwright | Source, metadata, application and desktop Chromium regression gates |
@@ -35,6 +35,10 @@ The new 35-topic Type C curriculum adds a source-backed in-process dependency ex
 ## Evidence and non-guarantees
 
 Lesson 1.1.9 adds seven synchronized composition cases, seven prediction questions and three contextual mechanisms. The companion Java application now has an opt-in Spring process-local teaching composition (Java SHA c7d3e2d741883b1aba5fcd1e51f4275ef48344ea, CI https://github.com/fasiltadesse22/food-ordering-platform-new/actions/runs/44915338911). It does not update a real merchant or payment record. Lesson 1.1.8 added six conceptual effects, eight prediction variants, an undo-versus-compensate inspector, and a source-fact/forward-remedy timeline; no new Java effect or real compensation exists. Conceptual React models do not run Java or external systems. A locally simulated payment/merchant/kitchen state is NOT a payment, source-authoritative merchant commitment or real preparation. Source-pinned Java tests establish narrow code properties, not arbitrary distributed resilience. `content/evidence/java-model-parity.json` maps reviewed Java pure-model fixtures and separately classified local composition expectations only and never runs the Java test suite in academy CI. POL-01–POL-10 remain [unresolved](../domain/CLUSTER_1_1_LESSON_1_1_5_DECISION_BACKLOG.md). The separately governed [Java platform current-state index](https://github.com/fasiltadesse22/food-ordering-platform-new/blob/main/docs/architecture/CURRENT_STATE.md) is authoritative for Java capabilities.
+
+## Lesson 1.1.11 enforcement scope
+
+The academy adds a 42-topic independent manuscript with four purpose-built controls: a quotation/cancellation invariant builder, a rule-to-evidence layer matrix, a two-writer race explorer and an eight-case prediction lab. The Java project now has a **real application pre-save quotation invariant**, plus a **separate classroom-only** cross-lifecycle session invariant and counterexample tests. Quoted totals are checked in the UC-001 application write path, not globally in the bare repository. Direct repository save is a deliberate demonstrated bypass. The single-JVM teaching session remains unauthenticated and volatile. No SQL constraints, durable transactions, cross-JVM consensus or external merchant/payment effects exist. The Java [engineering contract](https://github.com/fasiltadesse22/food-ordering-platform-new/blob/ccd59f7806e7d4c14dedd05c652d6dadad57c173/docs/engineering/LESSON_1_1_11_INVARIANT_ENFORCEMENT_CONTRACT.md) is authoritative for actual enforcement; POL-01–POL-10 remain unresolved.
 
 ## Deliberately deferred
 
