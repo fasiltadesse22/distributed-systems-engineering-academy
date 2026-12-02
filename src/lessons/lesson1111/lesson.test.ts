@@ -9,7 +9,7 @@ describe('Lesson 1.1.11 — evidence-scoped invariant education',()=>{
   expect(source.split(/\s+/).length).toBeGreaterThan(10000);
   for(const phrase of ['OrderIntakeInvariants','LocalCompositionInvariants','Bean Validation','@NotNull',
     'CHECK','UNIQUE','FOREIGN KEY','check-then-act','write skew','transaction isolation',
-    'POL-08','SUBMITTED_UNKNOWN','database constraint','database exists','invariant builder',
+    'POL-08','SUBMITTED_UNKNOWN','database constraint','no sql engine','invariant builder',
     'three-column rule-to-evidence lab','race explorer','prediction-before-reveal lab',
     'counterexample','PostgreSQL','Staff'])
    expect(source.toLowerCase()).toContain(phrase.toLowerCase());
