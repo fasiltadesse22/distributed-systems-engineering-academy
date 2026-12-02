@@ -1146,6 +1146,151 @@
       "evidenceClass": "conceptual_architecture_analysis",
       "evidenceNotes": "Java ADR 0002 at 8ad83fca330e517563bead38e39cb59da42306da, no Java runtime change; reused last 72-test baseline. React counterfactual remote models do not establish network or merchant effects; POL-01–POL-10 unresolved.",
       "reviewStatus": "expert_content_review_required"
+    },
+    {
+      "lessonId": "1.1.11",
+      "blueprintMode": "A",
+      "requirements": [
+        {
+          "blueprintField": "outcomes",
+          "topicIds": [
+            "first-define-what-it-means-for-a-fact-to-be-true",
+            "express-an-invariant-as-a-predicate-not-a-slogan",
+            "field-validation-is-not-a-business-state-decision",
+            "domain-construction-application-policy-and-repository-ownership-differ",
+            "the-local-cross-lifecycle-invariant-and-its-write-point"
+          ],
+          "verification": "src/lessons/lesson1111/lesson.test.ts",
+          "structuralOnly": true
+        },
+        {
+          "blueprintField": "prerequisites",
+          "topicIds": [
+            "a-perfectly-valid-request-can-demand-an-illegal-business-effect",
+            "exact-learning-outcomes-and-prerequisites"
+          ],
+          "verification": "src/lessons/lesson1111/lesson.test.ts",
+          "structuralOnly": true
+        },
+        {
+          "blueprintField": "scope",
+          "topicIds": [
+            "express-an-invariant-as-a-predicate-not-a-slogan",
+            "field-validation-is-not-a-business-state-decision",
+            "a-three-column-rule-to-evidence-classification",
+            "a-well-formed-command-after-cancellation-is-still-illegal",
+            "a-repeated-cancellation-and-the-difference-between-duplicate-command-and-duplica",
+            "domain-construction-application-policy-and-repository-ownership-differ",
+            "the-check-then-act-race-defeats-a-correct-predicate",
+            "atomicity-isolation-and-consistency-are-not-synonyms",
+            "a-database-check-constraint-protects-a-particular-row-predicate",
+            "unique-protects-an-exact-key-not-a-vague-promise-of-idempotency",
+            "foreign-key-and-referential-integrity-have-a-boundary-too",
+            "row-versions-and-conditional-updates-turn-a-guard-into-a-commit-condition",
+            "transaction-isolation-and-write-skew-complicate-multi-row-invariants"
+          ],
+          "verification": "src/lessons/lesson1111/lesson.test.ts",
+          "structuralOnly": true
+        },
+        {
+          "blueprintField": "mechanisms",
+          "topicIds": [
+            "whole-snapshot-quotation-consistency",
+            "input-amount-computed-amount-and-source-authoritative-money",
+            "a-repeated-cancellation-and-the-difference-between-duplicate-command-and-duplica",
+            "the-check-then-act-race-defeats-a-correct-predicate",
+            "row-versions-and-conditional-updates-turn-a-guard-into-a-commit-condition",
+            "build-the-invariant-then-discover-its-bypass",
+            "make-the-lost-update-race-visible"
+          ],
+          "verification": "src/lessons/lesson1111/lesson.test.ts",
+          "structuralOnly": true
+        },
+        {
+          "blueprintField": "visuals",
+          "topicIds": [
+            "build-the-invariant-then-discover-its-bypass",
+            "compare-the-three-enforcement-layers-and-their-evidence",
+            "make-the-lost-update-race-visible",
+            "commit-to-the-most-defensible-invariant-claim"
+          ],
+          "verification": "src/lessons/lesson1111/lesson.test.ts",
+          "structuralOnly": true
+        },
+        {
+          "blueprintField": "examples",
+          "topicIds": [
+            "a-perfectly-valid-request-can-demand-an-illegal-business-effect",
+            "whole-snapshot-quotation-consistency",
+            "input-amount-computed-amount-and-source-authoritative-money",
+            "a-repeated-cancellation-and-the-difference-between-duplicate-command-and-duplica",
+            "the-unknown-payment-result-is-not-a-violated-invariant-you-can-erase",
+            "the-check-must-be-placed-at-the-meaningful-write-boundary",
+            "classify-failure-by-the-first-missing-guarantee",
+            "work-through-a-precise-counterexample-casebook"
+          ],
+          "verification": "src/lessons/lesson1111/lesson.test.ts",
+          "structuralOnly": true
+        },
+        {
+          "blueprintField": "project",
+          "topicIds": [
+            "the-check-must-be-placed-at-the-meaningful-write-boundary",
+            "domain-construction-application-policy-and-repository-ownership-differ",
+            "the-exact-new-java-domain-invariant-and-application-hook",
+            "the-local-cross-lifecycle-invariant-and-its-write-point"
+          ],
+          "verification": "src/lessons/lesson1111/lesson.test.ts",
+          "structuralOnly": true
+        },
+        {
+          "blueprintField": "experiments",
+          "topicIds": [
+            "a-repeated-cancellation-and-the-difference-between-duplicate-command-and-duplica",
+            "an-atomic-map-operation-protects-one-key-not-one-business-intent",
+            "the-check-then-act-race-defeats-a-correct-predicate",
+            "build-the-invariant-then-discover-its-bypass",
+            "make-the-lost-update-race-visible",
+            "build-a-counterexample-matrix-before-trusting-green-tests",
+            "what-the-actual-failure-evidence-establishes"
+          ],
+          "verification": "src/lessons/lesson1111/lesson.test.ts",
+          "structuralOnly": true
+        },
+        {
+          "blueprintField": "diagnosis",
+          "topicIds": [
+            "classify-failure-by-the-first-missing-guarantee",
+            "investigate-the-double-charge-report-without-guessing"
+          ],
+          "verification": "src/lessons/lesson1111/lesson.test.ts",
+          "structuralOnly": true
+        },
+        {
+          "blueprintField": "mastery",
+          "topicIds": [
+            "why-notnull-alone-cannot-protect-payment-correctness",
+            "make-invariant-claims-falsifiable-for-reviewers",
+            "active-recall-and-staff-level-mastery-gate"
+          ],
+          "verification": "src/lessons/lesson1111/lesson.test.ts",
+          "structuralOnly": true
+        },
+        {
+          "blueprintField": "transfer",
+          "topicIds": [
+            "why-notnull-alone-cannot-protect-payment-correctness",
+            "transfer-invariant-reasoning-to-banking-reservations-and-inventory"
+          ],
+          "verification": "src/lessons/lesson1111/lesson.test.ts",
+          "structuralOnly": true
+        }
+      ],
+      "manuscript": "content/lessons/1.1.11.md",
+      "browserTest": "e2e/lesson1111.spec.ts",
+      "evidenceClass": "java_local_domain_and_application_invariants",
+      "evidenceNotes": "Java 1.1.11 implementation ccd59f7806e7d4c14dedd05c652d6dadad57c173 and post-merge CI 46887542352; 89 local JUnit, no SQL, merchant/payment or cross-JVM guarantee; POL-01–POL-10 unresolved. React race models may be counterfactual.",
+      "reviewStatus": "expert_content_review_required"
     }
   ]
 }
