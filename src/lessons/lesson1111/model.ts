@@ -127,7 +127,6 @@ export function race(mode:RaceMode,first:RaceDecision,second:RaceDecision):RaceR
   classification:'PURE_COUNTEREXAMPLE',
   remaining:'Not current JVM session behavior; shows what a correct guard alone cannot prevent.'
  };
- }
  const proposal=mode==='sql-proposal';
  return {
   label:proposal?'HYPOTHETICAL SQL CONDITIONAL COMMIT':'ONE-JVM SAME-KEY ATOMIC UPDATE',
