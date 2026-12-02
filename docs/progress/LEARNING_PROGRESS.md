@@ -1,6 +1,6 @@
 # Academy Learning Progress — Authoritative Ledger
 
-**Updated:** 2026-12-02 (Lesson 1.1.10 academy and Java ADR merged, post-merge verified and checkpoint frozen)  
+**Updated:** 2026-12-02 (Lesson 1.1.11 academy authoring/CI under verification; Java Type A invariants merged)  
 **Roadmap:** [Master Roadmap V1.0](../roadmap/MASTER_ROADMAP_V1.md) · 19 phases / 93 clusters  
 **Academy:** https://github.com/fasiltadesse22/distributed-systems-engineering-academy  
 **Application:** https://github.com/fasiltadesse22/food-ordering-platform-new
@@ -23,9 +23,10 @@
 | Lesson 1.1.8 — Terminal, reversible and irreversible business effects | **Merged and post-merge verified: 83 unit + 56 desktop Chromium passed** | [Canonical manuscript](../../content/lessons/1.1.8.md), [frozen checkpoint](../../checkpoints/LESSON_1_1_8.md), [PR #12](https://github.com/fasiltadesse22/distributed-systems-engineering-academy/pull/12), [post-merge standard CI](https://github.com/fasiltadesse22/distributed-systems-engineering-academy/actions/runs/44789327526) and [Chromium CI](https://github.com/fasiltadesse22/distributed-systems-engineering-academy/actions/runs/44789327481) | Java unchanged at `081d1f1a8777`; Type C conceptual only |
 | Lesson 1.1.9 — Ordering, payment and restaurant lifecycle composition | **Merged and post-merge verified: 91 unit + 60 desktop Chromium passed** | [Full 31-topic manuscript](../../content/lessons/1.1.9.md), [frozen checkpoint](../../checkpoints/LESSON_1_1_9.md), [academy PR #14](https://github.com/fasiltadesse22/distributed-systems-engineering-academy/pull/14), [post-merge standard CI](https://github.com/fasiltadesse22/distributed-systems-engineering-academy/actions/runs/44916161679) and [Chromium CI](https://github.com/fasiltadesse22/distributed-systems-engineering-academy/actions/runs/44916161678) | [Java PR #7](https://github.com/fasiltadesse22/food-ordering-platform-new/pull/7), merged `c7d3e2d74188`, [final 72-test CI](https://github.com/fasiltadesse22/food-ordering-platform-new/actions/runs/44915868366); process-local simulation only |
 | Lesson 1.1.10 — Workflow boundaries and collaboration without microservices | **Merged and post-merge verified: 99 Vitest + 65 desktop Chromium passed** | [Full 35-topic manuscript](../../content/lessons/1.1.10.md), [frozen checkpoint](../../checkpoints/LESSON_1_1_10.md), [academy implementation PR #16](https://github.com/fasiltadesse22/distributed-systems-engineering-academy/pull/16), [post-merge standard CI](https://github.com/fasiltadesse22/distributed-systems-engineering-academy/actions/runs/46883588202), [post-merge Chromium CI](https://github.com/fasiltadesse22/distributed-systems-engineering-academy/actions/runs/46883588401) | [Java ADR 0002 PR #9](https://github.com/fasiltadesse22/food-ordering-platform-new/pull/9), [Java freeze PR #10](https://github.com/fasiltadesse22/food-ordering-platform-new/pull/10); [final 72-test Java CI](https://github.com/fasiltadesse22/food-ordering-platform-new/actions/runs/46883634518); **no Java runtime change** |
-| Lessons 1.1.11–1.1.20 | Not started | Blueprint only | Deferred |
+| Lesson 1.1.11 — Invariant versus validation versus database constraint | **Academy feature implementation; CI/merge pending** | [42-topic manuscript](../../content/lessons/1.1.11.md), four labs, eight predictions; academy CI pending | [Java PR #11](https://github.com/fasiltadesse22/food-ordering-platform-new/pull/11), merged `ccd59f7806e7`, [post-merge 89-test CI](https://github.com/fasiltadesse22/food-ordering-platform-new/actions/runs/46887542352); local invariants, **no DB** |
+| Lessons 1.1.12–1.1.20 | Not started | Blueprint only | Deferred |
 
-**Next lesson:** 1.1.11 is **not started**. Lesson 1.1.10 merged, separately verified and checkpoint-frozen in both repositories as a Type C no-split architecture decision. POL-01–POL-10 remain unresolved.
+**Next lesson:** 1.1.12 is **not started**. Lesson 1.1.11 academy verification is in progress; Java local invariant implementation merged. No SQL or external payment/merchant guarantee. POL-01–POL-10 unresolved.
 
 ## Current learning assets
 

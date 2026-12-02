@@ -14,6 +14,7 @@ import manuscript7 from '../../content/lessons/1.1.7.md?raw';
 import manuscript8 from '../../content/lessons/1.1.8.md?raw';
 import manuscript9 from '../../content/lessons/1.1.9.md?raw';
 import manuscript10 from '../../content/lessons/1.1.10.md?raw';
+import manuscript11 from '../../content/lessons/1.1.11.md?raw';
 
 export type TopicAnchor = {readonly id:string;readonly heading:string;readonly nav:string;readonly legacySection?:number};
 export type LabAnchor = {readonly id:string;readonly topicId:string;readonly marker:string;readonly label:string;readonly legacyAfterBlock:number};
@@ -1701,6 +1702,294 @@ export const authoredLessonRegistry = {
     "topicId": "choose-a-boundary-before-seeing-the-trade-off",
     "marker": "In the prediction lab, commit",
     "label": "Predict the architecture boundary before revealing evidence",
+    "legacyAfterBlock": 1
+  }
+]
+ },
+ '1.1.11': {
+  id:'1.1.11',chapter:'C3',manuscript:manuscript11,
+  componentPath:'./lesson1111/Lesson1111.tsx',
+  topics:[
+  {
+    "id": "a-perfectly-valid-request-can-demand-an-illegal-business-effect",
+    "heading": "Orient — A perfectly valid request can demand an illegal business effect",
+    "nav": "A perfectly valid request can demand an illegal business effect",
+    "legacySection": 1
+  },
+  {
+    "id": "exact-learning-outcomes-and-prerequisites",
+    "heading": "Orient — Exact learning outcomes and prerequisites",
+    "nav": "Exact learning outcomes and prerequisites",
+    "legacySection": 2
+  },
+  {
+    "id": "first-define-what-it-means-for-a-fact-to-be-true",
+    "heading": "Understand — First define what it means for a fact to be true",
+    "nav": "First define what it means for a fact to be true",
+    "legacySection": 3
+  },
+  {
+    "id": "express-an-invariant-as-a-predicate-not-a-slogan",
+    "heading": "Understand — Express an invariant as a predicate, not a slogan",
+    "nav": "Express an invariant as a predicate, not a slogan",
+    "legacySection": 4
+  },
+  {
+    "id": "field-validation-is-not-a-business-state-decision",
+    "heading": "Understand — Field validation is not a business-state decision",
+    "nav": "Field validation is not a business-state decision",
+    "legacySection": 5
+  },
+  {
+    "id": "a-three-column-rule-to-evidence-classification",
+    "heading": "Understand — A three-column rule-to-evidence classification",
+    "nav": "A three-column rule-to-evidence classification",
+    "legacySection": 6
+  },
+  {
+    "id": "the-actual-request-boundary-in-the-java-platform",
+    "heading": "Understand — The actual request boundary in the Java platform",
+    "nav": "The actual request boundary in the Java platform",
+    "legacySection": 7
+  },
+  {
+    "id": "whole-snapshot-quotation-consistency",
+    "heading": "Understand — Whole-snapshot quotation consistency",
+    "nav": "Whole-snapshot quotation consistency",
+    "legacySection": 8
+  },
+  {
+    "id": "input-amount-computed-amount-and-source-authoritative-money",
+    "heading": "Understand — Input amount, computed amount and source-authoritative money",
+    "nav": "Input amount, computed amount and source-authoritative money",
+    "legacySection": 9
+  },
+  {
+    "id": "an-invariant-can-describe-a-state-or-a-transition",
+    "heading": "Understand — An invariant can describe a state or a transition",
+    "nav": "An invariant can describe a state or a transition",
+    "legacySection": 10
+  },
+  {
+    "id": "a-well-formed-command-after-cancellation-is-still-illegal",
+    "heading": "Understand — A well-formed command after cancellation is still illegal",
+    "nav": "A well-formed command after cancellation is still illegal",
+    "legacySection": 11
+  },
+  {
+    "id": "a-repeated-cancellation-and-the-difference-between-duplicate-command-and-duplica",
+    "heading": "Understand — A repeated cancellation and the difference between duplicate command and duplicate effect",
+    "nav": "A repeated cancellation and the difference between duplicate command and duplicate effect",
+    "legacySection": 12
+  },
+  {
+    "id": "the-unknown-payment-result-is-not-a-violated-invariant-you-can-erase",
+    "heading": "Understand — The unknown payment result is not a violated invariant you can erase",
+    "nav": "The unknown payment result is not a violated invariant you can erase",
+    "legacySection": 13
+  },
+  {
+    "id": "state-invariants-across-independent-owners-need-a-scope-boundary",
+    "heading": "Understand — State invariants across independent owners need a scope boundary",
+    "nav": "State invariants across independent owners need a scope boundary",
+    "legacySection": 14
+  },
+  {
+    "id": "rejection-semantics-are-part-of-correctness",
+    "heading": "Understand — Rejection semantics are part of correctness",
+    "nav": "Rejection semantics are part of correctness",
+    "legacySection": 15
+  },
+  {
+    "id": "the-check-must-be-placed-at-the-meaningful-write-boundary",
+    "heading": "Understand — The check must be placed at the meaningful write boundary",
+    "nav": "The check must be placed at the meaningful write boundary",
+    "legacySection": 16
+  },
+  {
+    "id": "domain-construction-application-policy-and-repository-ownership-differ",
+    "heading": "Understand — Domain construction, application policy and repository ownership differ",
+    "nav": "Domain construction, application policy and repository ownership differ",
+    "legacySection": 17
+  },
+  {
+    "id": "an-atomic-map-operation-protects-one-key-not-one-business-intent",
+    "heading": "Understand — An atomic map operation protects one key, not one business intent",
+    "nav": "An atomic map operation protects one key, not one business intent",
+    "legacySection": 18
+  },
+  {
+    "id": "the-check-then-act-race-defeats-a-correct-predicate",
+    "heading": "Understand — The check-then-act race defeats a correct predicate",
+    "nav": "The check-then-act race defeats a correct predicate",
+    "legacySection": 19
+  },
+  {
+    "id": "atomicity-isolation-and-consistency-are-not-synonyms",
+    "heading": "Understand — Atomicity, isolation and consistency are not synonyms",
+    "nav": "Atomicity, isolation and consistency are not synonyms",
+    "legacySection": 20
+  },
+  {
+    "id": "a-database-check-constraint-protects-a-particular-row-predicate",
+    "heading": "Understand — A database CHECK constraint protects a particular row predicate",
+    "nav": "A database CHECK constraint protects a particular row predicate",
+    "legacySection": 21
+  },
+  {
+    "id": "unique-protects-an-exact-key-not-a-vague-promise-of-idempotency",
+    "heading": "Understand — UNIQUE protects an exact key, not a vague promise of idempotency",
+    "nav": "UNIQUE protects an exact key, not a vague promise of idempotency",
+    "legacySection": 22
+  },
+  {
+    "id": "foreign-key-and-referential-integrity-have-a-boundary-too",
+    "heading": "Understand — FOREIGN KEY and referential integrity have a boundary too",
+    "nav": "FOREIGN KEY and referential integrity have a boundary too",
+    "legacySection": 23
+  },
+  {
+    "id": "row-versions-and-conditional-updates-turn-a-guard-into-a-commit-condition",
+    "heading": "Understand — Row versions and conditional updates turn a guard into a commit condition",
+    "nav": "Row versions and conditional updates turn a guard into a commit condition",
+    "legacySection": 24
+  },
+  {
+    "id": "transaction-isolation-and-write-skew-complicate-multi-row-invariants",
+    "heading": "Understand — Transaction isolation and write skew complicate multi-row invariants",
+    "nav": "Transaction isolation and write skew complicate multi-row invariants",
+    "legacySection": 25
+  },
+  {
+    "id": "a-hypothetical-database-schema-is-a-specification-not-evidence",
+    "heading": "Understand — A hypothetical database schema is a specification, not evidence",
+    "nav": "A hypothetical database schema is a specification, not evidence",
+    "legacySection": 26
+  },
+  {
+    "id": "a-database-cannot-certify-another-organization-s-business-fact",
+    "heading": "Understand — A database cannot certify another organization's business fact",
+    "nav": "A database cannot certify another organization's business fact",
+    "legacySection": 27
+  },
+  {
+    "id": "classify-failure-by-the-first-missing-guarantee",
+    "heading": "Understand — Classify failure by the first missing guarantee",
+    "nav": "Classify failure by the first missing guarantee",
+    "legacySection": 28
+  },
+  {
+    "id": "work-through-a-precise-counterexample-casebook",
+    "heading": "Explore — Work through a precise counterexample casebook",
+    "nav": "Work through a precise counterexample casebook",
+    "legacySection": 29
+  },
+  {
+    "id": "build-the-invariant-then-discover-its-bypass",
+    "heading": "Explore — Build the invariant, then discover its bypass",
+    "nav": "Build the invariant, then discover its bypass",
+    "legacySection": 30
+  },
+  {
+    "id": "compare-the-three-enforcement-layers-and-their-evidence",
+    "heading": "Explore — Compare the three enforcement layers and their evidence",
+    "nav": "Compare the three enforcement layers and their evidence",
+    "legacySection": 31
+  },
+  {
+    "id": "make-the-lost-update-race-visible",
+    "heading": "Explore — Make the lost-update race visible",
+    "nav": "Make the lost-update race visible",
+    "legacySection": 32
+  },
+  {
+    "id": "commit-to-the-most-defensible-invariant-claim",
+    "heading": "Predict — Commit to the most defensible invariant claim",
+    "nav": "Commit to the most defensible invariant claim",
+    "legacySection": 33
+  },
+  {
+    "id": "the-exact-new-java-domain-invariant-and-application-hook",
+    "heading": "Engineer — The exact new Java domain invariant and application hook",
+    "nav": "The exact new Java domain invariant and application hook",
+    "legacySection": 34
+  },
+  {
+    "id": "the-local-cross-lifecycle-invariant-and-its-write-point",
+    "heading": "Engineer — The local cross-lifecycle invariant and its write point",
+    "nav": "The local cross-lifecycle invariant and its write point",
+    "legacySection": 35
+  },
+  {
+    "id": "build-a-counterexample-matrix-before-trusting-green-tests",
+    "heading": "Verify — Build a counterexample matrix before trusting green tests",
+    "nav": "Build a counterexample matrix before trusting green tests",
+    "legacySection": 36
+  },
+  {
+    "id": "what-the-actual-failure-evidence-establishes",
+    "heading": "Verify — What the actual failure evidence establishes",
+    "nav": "What the actual failure evidence establishes",
+    "legacySection": 37
+  },
+  {
+    "id": "investigate-the-double-charge-report-without-guessing",
+    "heading": "Diagnose — Investigate the double-charge report without guessing",
+    "nav": "Investigate the double-charge report without guessing",
+    "legacySection": 38
+  },
+  {
+    "id": "why-notnull-alone-cannot-protect-payment-correctness",
+    "heading": "Defend — Why @NotNull alone cannot protect payment correctness",
+    "nav": "Why @NotNull alone cannot protect payment correctness",
+    "legacySection": 39
+  },
+  {
+    "id": "make-invariant-claims-falsifiable-for-reviewers",
+    "heading": "Defend — Make invariant claims falsifiable for reviewers",
+    "nav": "Make invariant claims falsifiable for reviewers",
+    "legacySection": 40
+  },
+  {
+    "id": "transfer-invariant-reasoning-to-banking-reservations-and-inventory",
+    "heading": "Retain — Transfer invariant reasoning to banking, reservations and inventory",
+    "nav": "Transfer invariant reasoning to banking, reservations and inventory",
+    "legacySection": 41
+  },
+  {
+    "id": "active-recall-and-staff-level-mastery-gate",
+    "heading": "Retain — Active recall and Staff-level mastery gate",
+    "nav": "Active recall and Staff-level mastery gate",
+    "legacySection": 42
+  }
+],
+  labs:[
+  {
+    "id": "lab-invariant-builder",
+    "topicId": "build-the-invariant-then-discover-its-bypass",
+    "marker": "In the invariant builder, vary",
+    "label": "Construct quote and cancellation counterexamples with real enforcement limits",
+    "legacyAfterBlock": 1
+  },
+  {
+    "id": "lab-three-enforcement-layers",
+    "topicId": "compare-the-three-enforcement-layers-and-their-evidence",
+    "marker": "The three-column rule-to-evidence lab shows",
+    "label": "Validation, domain and hypothetical database rule-to-evidence matrix",
+    "legacyAfterBlock": 1
+  },
+  {
+    "id": "lab-check-then-act-race",
+    "topicId": "make-the-lost-update-race-visible",
+    "marker": "The race explorer reveals",
+    "label": "Check-then-act concurrency compared with one-JVM atomic update",
+    "legacyAfterBlock": 1
+  },
+  {
+    "id": "lab-invariant-prediction",
+    "topicId": "commit-to-the-most-defensible-invariant-claim",
+    "marker": "The prediction-before-reveal lab provides",
+    "label": "Predict invariant scope and diagnose overbroad guarantees",
     "legacyAfterBlock": 1
   }
 ]
