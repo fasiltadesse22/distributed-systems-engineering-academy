@@ -2,14 +2,13 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {validateProgress} from './check-progress-governance.mjs';
 
-const complete=['1.1.1','1.1.2','1.1.3','1.1.4','1.1.5','1.1.6','1.1.7','1.1.8','1.1.9'];
+const complete=['1.1.1','1.1.2','1.1.3','1.1.4','1.1.5','1.1.6','1.1.7','1.1.8','1.1.9','1.1.10'];
 const fixture=()=>{
  const rows=complete.map(id=>'| Lesson '+id+': topic | **Merged and verified** | [checkpoint](../../checkpoints/LESSON_'+id.replaceAll('.','_')+'.md) | Source |');
  return [
   '# Academy Progress', '**Current status authority:** table below is active.',
   '## Verified checkpoints','| Scope | Status | Evidence | Java |',
   '|---|---|---|---|',...rows,
-  '| Lesson 1.1.10: boundary analysis | **Implementation under CI, merge pending** | manuscript | Java ADR only |',
   '| Lessons 1.1.11–1.1.20 | Not started | Blueprint only | Deferred |',
   '## HISTORICAL Lesson 1.1.6 candidate — 2026-11-17',
   'A past snapshot said merge pending. It is now historical.'
@@ -46,4 +45,9 @@ test('eighth lesson cannot retain implementation-pending status after evidence f
 test('ninth lesson cannot retain implementation-pending status after freeze',()=>{
  const content=fixture().replace('Lesson 1.1.9: topic | **Merged and verified**','Lesson 1.1.9: topic | **CI pending**');
  assert.match(validateProgress(content).join(' '),/1\.1\.9/);
+});
+
+test('tenth lesson cannot retain an implementation-pending status after evidence freeze',()=>{
+ const status=fixture().replace('Lesson 1.1.10: topic | **Merged and verified**','Lesson 1.1.10: topic | **CI pending**');
+ assert.match(validateProgress(status).join(' '),/1\.1\.10/);
 });
