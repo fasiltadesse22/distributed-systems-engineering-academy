@@ -1,8 +1,8 @@
-# Current Academy Architecture — Through Lesson 1.1.10 (academy feature branch pending release verification)
+# Current Academy Architecture — Through Lesson 1.1.10
 
 **Purpose:** current capabilities, data ownership and non-guarantees. This is not a copy of the full manuscripts, an ADR or an historical checkpoint.
 
-**Current verified lesson implementation:** academy merged implementation `0fc00063082a3069a8393e514b78f3c64b680362` and Java application implementation `c7d3e2d741883b1aba5fcd1e51f4275ef48344ea` (Java final documentation revision `71a5172d04f11b26d01f5ba23e1067f0d80e524c`). [Lesson 1.1.9 checkpoint](../../checkpoints/LESSON_1_1_9.md) records immutable results and independent CI. The [Lesson 1.1.8 checkpoint](../../checkpoints/LESSON_1_1_8.md) and [earlier governance checkpoint](../../checkpoints/PRE_1_1_8_ACADEMY_ARCHITECTURE_STABILIZATION.md) remain historical. Revalidate both latest `main` SHAs before future execution.
+**Current lesson implementation:** academy feature merge `b660026e24bb3ad6c9b8070635aa334d8228b641`; Java source implementation remains `c7d3e2d741883b1aba5fcd1e51f4275ef48344ea` because this lesson is Type C, with Java ADR 0002 merge `8ad83fca330e517563bead38e39cb59da42306da` and documentary checkpoint merge `7179bc45432c1134db5072dc0058a597c1e66d05`. [Lesson 1.1.10 checkpoint](../../checkpoints/LESSON_1_1_10.md) owns the exact CI and final release evidence. [Lesson 1.1.9 checkpoint](../../checkpoints/LESSON_1_1_9.md) remains historical. The [Lesson 1.1.8 checkpoint](../../checkpoints/LESSON_1_1_8.md) and [earlier governance checkpoint](../../checkpoints/PRE_1_1_8_ACADEMY_ARCHITECTURE_STABILIZATION.md) remain historical. Revalidate both latest `main` SHAs before future execution.
 
 ## Actual modules and authoritative sources
 
@@ -30,7 +30,7 @@
 
 ## Lesson 1.1.10 analysis evidence
 
-The new 35-topic Type C curriculum adds a source-backed in-process dependency explorer, a local commit and hypothetical remote sequence timeline, a duplicate/timeout counterfactual explorer and a seven-question boundary prediction lab. Java [ADR 0002](https://github.com/fasiltadesse22/food-ordering-platform-new/blob/8ad83fca330e517563bead38e39cb59da42306da/docs/adr/0002-in-process-collaboration-no-premature-split.md) records an accepted no-split rationale. Java code and its source-owned local effects are unchanged: the latest runtime implementation is still 1.1.9. The remote alternatives are predictions without measurements or executable remote fault tests; import-direction validation is narrow and does not prove owner-aligned modules. Academy CI/merge status must be reconciled from actual runs before treating this feature branch as verified.
+The new 35-topic Type C curriculum adds a source-backed in-process dependency explorer, a local commit and hypothetical remote sequence timeline, a duplicate/timeout counterfactual explorer and a seven-question boundary prediction lab. Java [ADR 0002](https://github.com/fasiltadesse22/food-ordering-platform-new/blob/8ad83fca330e517563bead38e39cb59da42306da/docs/adr/0002-in-process-collaboration-no-premature-split.md) records an accepted no-split rationale. Java code and its source-owned local effects are unchanged: the latest runtime implementation is still 1.1.9. The remote alternatives are predictions without measurements or executable remote fault tests; import-direction validation is narrow and does not prove owner-aligned modules. Feature-branch verification passed 99/99 Vitest and 65/65 desktop Chromium. Post-merge CI and documentation-finalization evidence is recorded in the Lesson 1.1.10 checkpoint; do not treat content or React models as distributed runtime tests.
 
 ## Evidence and non-guarantees
 
