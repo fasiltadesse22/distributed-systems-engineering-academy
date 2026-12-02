@@ -206,5 +206,30 @@
         "POL-01–POL-10 unresolved; React parity is manually reviewed, not runtime JVM verification"
       ]
     }
+  ],
+  "architectureDecisions": [
+    {
+      "id": "lesson110-adr-no-split",
+      "lesson": "1.1.10",
+      "classification": "source-backed-design-decision-no-new-java-runtime",
+      "javaCommit": "8ad83fca330e517563bead38e39cb59da42306da",
+      "javaRun": "https://github.com/fasiltadesse22/food-ordering-platform-new/actions/runs/46882519321",
+      "sourcePaths": [
+        "docs/adr/0002-in-process-collaboration-no-premature-split.md",
+        "src/main/java/com/academy/foodordering/application/PlaceOrderService.java",
+        "src/main/java/com/academy/foodordering/application/simulation/LocalCompositionSimulation.java",
+        "scripts/check_repository_governance.py"
+      ],
+      "tests": [
+        "scripts/test_repository_governance.py",
+        "src/test/java/com/academy/foodordering/application/simulation/LocalCompositionIntegrationTest.java"
+      ],
+      "limitations": [
+        "ADR records decision but does not create semantic Maven modules or services",
+        "Source static import checks are limited; no full architecture proof",
+        "Hypothetical remote results not executed",
+        "POL-01–POL-10 unresolved"
+      ]
+    }
   ]
 }

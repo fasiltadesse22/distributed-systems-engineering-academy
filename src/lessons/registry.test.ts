@@ -8,18 +8,18 @@ const planned=blueprint.chapters.flatMap(c=>c.lessons.map(l=>l.id));
 const entries=authoredLessonIds.map(id=>authoredLessonRegistry[id]);
 
 describe('academy registry / canonical reading architecture',()=>{
- it('preserves nine authored lessons and separates eleven blueprint-only lessons',()=>{
-  expect(authoredLessonIds).toEqual(['1.1.1','1.1.2','1.1.3','1.1.4','1.1.5','1.1.6','1.1.7','1.1.8','1.1.9']);
+ it('preserves ten authored lessons and separates ten blueprint-only lessons',()=>{
+  expect(authoredLessonIds).toEqual(['1.1.1','1.1.2','1.1.3','1.1.4','1.1.5','1.1.6','1.1.7','1.1.8','1.1.9','1.1.10']);
   expect(planned).toHaveLength(20);
-  expect(planned.filter(id=>!getAuthoredLesson(id))).toHaveLength(11);
-  expect(getAuthoredLesson('1.1.10')).toBeUndefined();
+  expect(planned.filter(id=>!getAuthoredLesson(id))).toHaveLength(10);
+  expect(getAuthoredLesson('1.1.11')).toBeUndefined();
   expect(validateAuthoredEntries(entries,planned)).toEqual([]);
-  expect(registeredComponentPaths()).toHaveLength(9);
+  expect(registeredComponentPaths()).toHaveLength(10);
   for(const e of entries)expect(getLessonComponent(e.id),e.id).toBeDefined();
  });
- it('contains 183 complete uniquely anchored source topics and 37 contextual labs',()=>{
-  expect(entries.reduce((n,x)=>n+x.topics.length,0)).toBe(183);
-  expect(entries.reduce((n,x)=>n+x.labs.length,0)).toBe(37);
+ it('contains 218 complete uniquely anchored source topics and 41 contextual labs',()=>{
+  expect(entries.reduce((n,x)=>n+x.topics.length,0)).toBe(218);
+  expect(entries.reduce((n,x)=>n+x.labs.length,0)).toBe(41);
   for(const e of entries){
    const parsed=getLessonTopics(e.id);
    expect(parsed.length).toBe(e.topics.length);
