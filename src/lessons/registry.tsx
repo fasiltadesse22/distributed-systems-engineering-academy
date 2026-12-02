@@ -13,6 +13,7 @@ import manuscript6 from '../../content/lessons/1.1.6.md?raw';
 import manuscript7 from '../../content/lessons/1.1.7.md?raw';
 import manuscript8 from '../../content/lessons/1.1.8.md?raw';
 import manuscript9 from '../../content/lessons/1.1.9.md?raw';
+import manuscript10 from '../../content/lessons/1.1.10.md?raw';
 
 export type TopicAnchor = {readonly id:string;readonly heading:string;readonly nav:string;readonly legacySection?:number};
 export type LabAnchor = {readonly id:string;readonly topicId:string;readonly marker:string;readonly label:string;readonly legacyAfterBlock:number};
@@ -1454,6 +1455,252 @@ export const authoredLessonRegistry = {
     "topicId": "before-revealing-a-composed-outcome",
     "marker": "In the prediction exercise, commit to one outcome",
     "label": "Predict cross-lifecycle legal decisions before reveal",
+    "legacyAfterBlock": 1
+  }
+]
+ },
+ '1.1.10': {
+  id:'1.1.10',chapter:'C2',manuscript:manuscript10,
+  componentPath:'./lesson1110/Lesson1110.tsx',
+  topics:[
+  {
+    "id": "the-surprising-design-goal-is-to-avoid-inventing-a-network",
+    "heading": "Orient — The surprising design goal is to avoid inventing a network",
+    "nav": "The surprising design goal is to avoid inventing a network",
+    "legacySection": 1
+  },
+  {
+    "id": "learning-contract-prerequisites-and-non-goals",
+    "heading": "Orient — Learning contract, prerequisites and non-goals",
+    "nav": "Learning contract, prerequisites and non-goals",
+    "legacySection": 2
+  },
+  {
+    "id": "a-business-actor-is-not-a-bounded-context-module-or-service",
+    "heading": "Understand — A business actor is not a bounded context, module or service",
+    "nav": "A business actor is not a bounded context, module or service",
+    "legacySection": 3
+  },
+  {
+    "id": "four-boundaries-that-engineers-routinely-confuse",
+    "heading": "Understand — Four boundaries that engineers routinely confuse",
+    "nav": "Four boundaries that engineers routinely confuse",
+    "legacySection": 4
+  },
+  {
+    "id": "real-application-evidence-comes-before-speculative-boxes",
+    "heading": "Understand — Real application evidence comes before speculative boxes",
+    "nav": "Real application evidence comes before speculative boxes",
+    "legacySection": 5
+  },
+  {
+    "id": "walk-the-real-intake-sequence-call-by-call",
+    "heading": "Understand — Walk the real intake sequence call by call",
+    "nav": "Walk the real intake sequence call by call",
+    "legacySection": 6
+  },
+  {
+    "id": "the-difference-between-a-method-boundary-and-a-commit-boundary",
+    "heading": "Understand — The difference between a method boundary and a commit boundary",
+    "nav": "The difference between a method boundary and a commit boundary",
+    "legacySection": 7
+  },
+  {
+    "id": "semantic-ownership-and-the-coordination-temptation",
+    "heading": "Understand — Semantic ownership and the coordination temptation",
+    "nav": "Semantic ownership and the coordination temptation",
+    "legacySection": 8
+  },
+  {
+    "id": "interfaces-are-useful-seams-not-services-in-disguise",
+    "heading": "Understand — Interfaces are useful seams, not services in disguise",
+    "nav": "Interfaces are useful seams, not services in disguise",
+    "legacySection": 9
+  },
+  {
+    "id": "modularity-means-change-containment-not-package-decoration",
+    "heading": "Understand — Modularity means change containment, not package decoration",
+    "nav": "Modularity means change containment, not package decoration",
+    "legacySection": 10
+  },
+  {
+    "id": "a-local-restaurant-decision-called-twice",
+    "heading": "Understand — A local restaurant decision called twice",
+    "nav": "A local restaurant decision called twice",
+    "legacySection": 11
+  },
+  {
+    "id": "what-changes-when-the-same-command-becomes-remote",
+    "heading": "Understand — What changes when the same command becomes remote",
+    "nav": "What changes when the same command becomes remote",
+    "legacySection": 12
+  },
+  {
+    "id": "remote-reads-bring-subtle-problems-too",
+    "heading": "Understand — Remote reads bring subtle problems too",
+    "nav": "Remote reads bring subtle problems too",
+    "legacySection": 13
+  },
+  {
+    "id": "remote-boundaries-create-new-forms-of-latency",
+    "heading": "Understand — Remote boundaries create new forms of latency",
+    "nav": "Remote boundaries create new forms of latency",
+    "legacySection": 14
+  },
+  {
+    "id": "timeout-is-not-proof-of-business-failure",
+    "heading": "Understand — Timeout is not proof of business failure",
+    "nav": "Timeout is not proof of business failure",
+    "legacySection": 15
+  },
+  {
+    "id": "cross-boundary-invariants-become-coordination-obligations",
+    "heading": "Understand — Cross-boundary invariants become coordination obligations",
+    "nav": "Cross-boundary invariants become coordination obligations",
+    "legacySection": 16
+  },
+  {
+    "id": "local-code-changes-may-solve-coupling-before-network-extraction",
+    "heading": "Understand — Local code changes may solve coupling before network extraction",
+    "nav": "Local code changes may solve coupling before network extraction",
+    "legacySection": 17
+  },
+  {
+    "id": "extracting-a-service-changes-who-owns-data-and-incidents",
+    "heading": "Understand — Extracting a service changes who owns data and incidents",
+    "nav": "Extracting a service changes who owns data and incidents",
+    "legacySection": 18
+  },
+  {
+    "id": "current-dependency-graph-and-candidate-seams",
+    "heading": "Explore — Current dependency graph and candidate seams",
+    "nav": "Current dependency graph and candidate seams",
+    "legacySection": 19
+  },
+  {
+    "id": "commit-timeline-for-actual-intake-and-hypothetical-extraction",
+    "heading": "Explore — Commit timeline for actual intake and hypothetical extraction",
+    "nav": "Commit timeline for actual intake and hypothetical extraction",
+    "legacySection": 20
+  },
+  {
+    "id": "three-alternative-topologies-one-business-workflow",
+    "heading": "Explore — Three alternative topologies, one business workflow",
+    "nav": "Three alternative topologies, one business workflow",
+    "legacySection": 21
+  },
+  {
+    "id": "a-duplicated-decision-after-a-lost-response",
+    "heading": "Explore — A duplicated decision after a lost response",
+    "nav": "A duplicated decision after a lost response",
+    "legacySection": 22
+  },
+  {
+    "id": "choose-a-boundary-before-seeing-the-trade-off",
+    "heading": "Predict — Choose a boundary before seeing the trade-off",
+    "nav": "Choose a boundary before seeing the trade-off",
+    "legacySection": 23
+  },
+  {
+    "id": "build-the-ownership-and-dependency-table-from-source",
+    "heading": "Engineer — Build the ownership and dependency table from source",
+    "nav": "Build the ownership and dependency table from source",
+    "legacySection": 24
+  },
+  {
+    "id": "derive-a-minimal-no-split-architecture-decision",
+    "heading": "Engineer — Derive a minimal no-split architecture decision",
+    "nav": "Derive a minimal no-split architecture decision",
+    "legacySection": 25
+  },
+  {
+    "id": "write-a-falsifiable-extraction-hypothesis",
+    "heading": "Engineer — Write a falsifiable extraction hypothesis",
+    "nav": "Write a falsifiable extraction hypothesis",
+    "legacySection": 26
+  },
+  {
+    "id": "design-boundaries-that-carry-semantic-contracts",
+    "heading": "Engineer — Design boundaries that carry semantic contracts",
+    "nav": "Design boundaries that carry semantic contracts",
+    "legacySection": 27
+  },
+  {
+    "id": "what-architectural-tests-can-and-cannot-prove",
+    "heading": "Verify — What architectural tests can and cannot prove",
+    "nav": "What architectural tests can and cannot prove",
+    "legacySection": 28
+  },
+  {
+    "id": "turn-counterfactual-failure-into-a-future-test-plan",
+    "heading": "Verify — Turn counterfactual failure into a future test plan",
+    "nav": "Turn counterfactual failure into a future test plan",
+    "legacySection": 29
+  },
+  {
+    "id": "is-shared-code-actually-the-problem",
+    "heading": "Diagnose — Is shared code actually the problem?",
+    "nav": "Is shared code actually the problem?",
+    "legacySection": 30
+  },
+  {
+    "id": "a-proposed-merchant-http-api-is-called-twice",
+    "heading": "Diagnose — A proposed merchant HTTP API is called twice",
+    "nav": "A proposed merchant HTTP API is called twice",
+    "legacySection": 31
+  },
+  {
+    "id": "why-not-launch-three-services-on-day-one",
+    "heading": "Defend — Why not launch three services on day one?",
+    "nav": "Why not launch three services on day one?",
+    "legacySection": 32
+  },
+  {
+    "id": "present-a-quantified-future-decision-without-fabricated-data",
+    "heading": "Defend — Present a quantified future decision without fabricated data",
+    "nav": "Present a quantified future decision without fabricated data",
+    "legacySection": 33
+  },
+  {
+    "id": "transfer-no-split-reasoning-to-banking-and-reservations",
+    "heading": "Retain — Transfer no-split reasoning to banking and reservations",
+    "nav": "Transfer no-split reasoning to banking and reservations",
+    "legacySection": 34
+  },
+  {
+    "id": "retrieval-practice-and-staff-level-mastery-gate",
+    "heading": "Retain — Retrieval practice and Staff-level mastery gate",
+    "nav": "Retrieval practice and Staff-level mastery gate",
+    "legacySection": 35
+  }
+],
+  labs:[
+  {
+    "id": "lab-actual-dependency-seams",
+    "topicId": "current-dependency-graph-and-candidate-seams",
+    "marker": "In the architecture dependency explorer, compare",
+    "label": "Actual in-process dependencies versus proposed remote seams",
+    "legacyAfterBlock": 1
+  },
+  {
+    "id": "lab-real-local-commit-timeline",
+    "topicId": "commit-timeline-for-actual-intake-and-hypothetical-extraction",
+    "marker": "The in-process sequence diagram marks",
+    "label": "Local intake commit boundary and hypothetical remote sequence",
+    "legacyAfterBlock": 1
+  },
+  {
+    "id": "lab-remote-duplicate-hypothesis",
+    "topicId": "a-duplicated-decision-after-a-lost-response",
+    "marker": "The duplicate command explorer intentionally",
+    "label": "Duplicate merchant command and lost-response investigation",
+    "legacyAfterBlock": 1
+  },
+  {
+    "id": "lab-architecture-prediction",
+    "topicId": "choose-a-boundary-before-seeing-the-trade-off",
+    "marker": "In the prediction lab, commit",
+    "label": "Predict the architecture boundary before revealing evidence",
     "legacyAfterBlock": 1
   }
 ]
