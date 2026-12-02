@@ -20,7 +20,7 @@ The authoritative [Master Roadmap V1](docs/roadmap/MASTER_ROADMAP_V1.md) covers 
 | 1.1.10 · Workflow boundaries without microservices | 35 | [Manuscript](content/lessons/1.1.10.md) |
 | 1.1.11 · Invariant versus validation versus database constraint | 42 | [Manuscript](content/lessons/1.1.11.md) |
 
-The [progress ledger](docs/progress/LEARNING_PROGRESS.md) is the *only current lesson-status register*. [Historical checkpoints](checkpoints/LESSON_1_1_11.md) record what was verified in a specific earlier revision.
+The [progress ledger](docs/progress/LEARNING_PROGRESS.md) is the *only current lesson-status register*. [Historical checkpoints](checkpoints/LESSON_1_1_10.md) record what was verified in a specific earlier revision.
 
 ## Run and verify
 
