@@ -19,7 +19,7 @@ The authoritative [Master Roadmap V1](docs/roadmap/MASTER_ROADMAP_V1.md) covers 
 | 1.1.9 · Independent lifecycle composition | 31 | [Manuscript](content/lessons/1.1.9.md) |
 | 1.1.10 · Workflow boundaries without microservices | 35 | [Manuscript](content/lessons/1.1.10.md) |
 
-The [progress ledger](docs/progress/LEARNING_PROGRESS.md) is the *only current lesson-status register*. [Historical checkpoints](checkpoints/LESSON_1_1_9.md) record what was verified in a specific earlier revision.
+The [progress ledger](docs/progress/LEARNING_PROGRESS.md) is the *only current lesson-status register*. [Historical checkpoints](checkpoints/LESSON_1_1_10.md) record what was verified in a specific earlier revision.
 
 ## Run and verify
 
@@ -67,4 +67,4 @@ The actual Java application remains a **single deployable** with process-local r
 - [Coverage and manuscript baselines](content/coverage/cluster-1.1-authored.json) — structurally checked requirements and unchanged source blobs.
 - [Governance stabilization checkpoint](checkpoints/PRE_1_1_8_ACADEMY_ARCHITECTURE_STABILIZATION.md) — implementation/evidence record.
 
-Do not interpret an academy simulation or conceptual diagram as executed Java, source-authorized financial effects, or approved business policy. Lesson **1.1.9** is merged, independently post-merge verified and checkpoint-frozen in both academy and Java repositories. Lesson **1.1.10** is authored in the academy feature branch and awaiting required CI/merge. The [Java no-split ADR 0002](https://github.com/fasiltadesse22/food-ordering-platform-new/blob/8ad83fca330e517563bead38e39cb59da42306da/docs/adr/0002-in-process-collaboration-no-premature-split.md) is merged, with **no Java runtime change**. Lesson **1.1.11** remains unstarted.
+Do not interpret an academy simulation or conceptual diagram as executed Java, source-authorized financial effects, or approved business policy. Lesson **1.1.9** is merged, independently post-merge verified and checkpoint-frozen in both academy and Java repositories. Lesson **1.1.10** is implemented and merged in [academy PR #16](https://github.com/fasiltadesse22/distributed-systems-engineering-academy/pull/16) and finalized in the [frozen checkpoint](checkpoints/LESSON_1_1_10.md). The [Java no-split ADR 0002](https://github.com/fasiltadesse22/food-ordering-platform-new/blob/8ad83fca330e517563bead38e39cb59da42306da/docs/adr/0002-in-process-collaboration-no-premature-split.md) is merged, with **no Java runtime change**. Lesson **1.1.11** remains unstarted; no real distributed service was introduced.
