@@ -1,11 +1,11 @@
 import {test,expect} from '@playwright/test';
 
-test('ten continuous manuscripts retain 218 stable topic IDs and 41 positioned labs',async({page})=>{
- const counts=[13,14,16,16,22,19,26,26,31,35];
- const labs=[8,8,2,3,3,3,4,3,3,4];
+test('eleven continuous manuscripts retain 260 stable topic IDs and 45 positioned labs',async({page})=>{
+ const counts=[13,14,16,16,22,19,26,26,31,35,42];
+ const labs=[8,8,2,3,3,3,4,3,3,4,4];
  const errors:string[]=[];
  page.on('pageerror',e=>errors.push(e.message));
- for(let n=1;n<=10;n++){
+ for(let n=1;n<=11;n++){
   const id='1.1.'+n;
   await page.goto('/#/lesson/'+id);
   const lesson=page.getByTestId('lesson-'+id);
@@ -38,13 +38,13 @@ test('permalink topic identities and original numerical links address the same t
 test('next unimplemented lesson stays blueprint-only; homepage and blueprint describe real Java evidence accurately',async({page})=>{
  await page.goto('/');
  await expect(page.locator('.hero-flow')).toContainText('CONCEPTUAL EXAMPLE');
- await expect(page.locator('.repo-banner')).toContainText('Lesson 1.1.9');
- await expect(page.locator('.repo-banner a')).toHaveAttribute('href',/c7d3e2d741883b1aba5fcd1e51f4275ef48344ea/);
+ await expect(page.locator('.repo-banner')).toContainText('Lesson 1.1.11');
+ await expect(page.locator('.repo-banner a')).toHaveAttribute('href',/ccd59f7806e7d4c14dedd05c652d6dadad57c173/);
  await page.goto('/#/blueprint');
- await expect(page.locator('.page-heading')).toContainText('10 of the 20');
+ await expect(page.locator('.page-heading')).toContainText('11 of the 20');
  await page.getByRole('tab',{name:'Project evolution'}).click();
- await expect(page.locator('.page')).toContainText('72 passing JUnit tests');
- await page.goto('/#/lesson/1.1.11');
+ await expect(page.locator('.page')).toContainText('89 passing JUnit tests');
+ await page.goto('/#/lesson/1.1.12');
  await expect(page.locator('.reading-sheet')).toContainText('Blueprint specification, not an authored lesson');
 });
 
