@@ -57,6 +57,11 @@
       "path": "content/lessons/1.1.11.md",
       "gitBlobSha": "2558b5732297e412190b00f2f3c7b56b119f6d1a",
       "sectionCount": 42
+    },
+    "1.1.12": {
+      "path": "content/lessons/1.1.12.md",
+      "gitBlobSha": "fc207eb472356e0b1fd39a65aa310e4d9b873115",
+      "sectionCount": 47
     }
   }
 }
