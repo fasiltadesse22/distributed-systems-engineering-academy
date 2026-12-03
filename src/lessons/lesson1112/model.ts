@@ -1,7 +1,7 @@
 /** Lesson 1.1.12: deterministic INSTRUCTIONAL models, not Java/network execution. */
 export type Family='place'|'merchant'|'payment'|'cancel'|'refund';
 export type Evidence='REAL_LOCAL_INTAKE'|'CLASSROOM_SIMULATED'|'HYPOTHETICAL'|'UNKNOWN_EXTERNAL';
-export type Reception='FIRST_APPLIED'|'FIRST_REJECTED'|'REPLAYED_APPLIED'|'REPLAYED_REJECTED'|'PAYLOAD_CONFLICT'|'RESPONSE_LOST'|'HTTP_NEW_INTAKE';
+export type Reception='FIRST_APPLIED'|'FIRST_REJECTED'|'REPLAYED_APPLIED'|'REPLAYED_REJECTED'|'PAYLOAD_CONFLICT'|'RESPONSE_LOST'|'HTTP_NEW_INTAKE'|'RECEIPTS_CLEARED';
 export interface Input {
  family:Family;orderId:string;callerScope:string;commandId:string;payload:string;
  delivery:'DELIVER'|'LOSE_REPLY';
@@ -58,7 +58,7 @@ export function receive(before:Ledger,x:Input):Ledger {
 }
 export function resetReceiptOnly(before:Ledger):Ledger{
  return {...before,receipts:{},rows:[...before.rows,{
-  request:before.requests,commandId:'—',scope:'classroom reset',reception:'RESPONSE_LOST',
+  request:before.requests,commandId:'—',scope:'classroom reset',reception:'RECEIPTS_CLEARED',
   explanation:'Receipt map cleared in teaching model; existing local session state deliberately preserved. Not actual JVM restart, not durable recovery.',
   localFactCount:before.appliedFacts,localEvaluations:before.localEvaluations
  }]};
