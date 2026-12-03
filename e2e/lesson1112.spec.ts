@@ -55,7 +55,7 @@ test('lost-response timeline separates request and command identity with predict
  await lab.getByLabel('Retry identity choice').selectOption('stable');
  await expect(lab.getByTestId('replay-timeline-result')).toContainText('REPLAYED REJECTED');
  await lab.getByRole('button',{name:'Next step'}).click();
- await expect(lab.getByTestId('replay-timeline-result')).toContainText('Step');
+ await expect(lab.getByTestId('replay-timeline-result')).toContainText('Selected step:');
 });
 test('five-family selector exposes source boundaries without fake payment guarantees',async({page})=>{
  await page.goto('/#/lesson/1.1.12?section=40');
