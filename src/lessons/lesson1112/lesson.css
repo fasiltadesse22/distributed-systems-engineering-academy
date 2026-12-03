@@ -1,0 +1,62 @@
+.l112-figure{margin:1.6rem 0;border-top:1px solid var(--line,#68747a);border-bottom:1px solid var(--line,#68747a);padding:1.4rem 0;line-height:1.55;color:inherit}
+.l112-figure h3{font-size:1.27rem;margin:.4rem 0 .5rem}.l112-figure h4{font-size:.95rem;margin:1.2rem 0 .6rem}
+.l112-figure p{line-height:1.65}.l112-eyebrow{font-size:.69rem;letter-spacing:.115em;font-weight:750;opacity:.8}
+.l112-controls{display:flex;flex-wrap:wrap;gap:1.3rem;margin:1.15rem 0}
+.l112-controls label,.l112-blocklabel{display:flex;flex-direction:column;gap:.45rem;font-size:.83rem;min-width:min(16rem,100%);flex:1}
+.l112-figure select{color:inherit;background:var(--surface,#26323a);border:1px solid #8d99a5;border-radius:.4rem;padding:.55rem;width:100%;min-width:0}
+.l112-figure button{cursor:pointer;background:transparent;border:1px solid #8b98a5;border-radius:.38rem;color:inherit;padding:.55rem .75rem}
+.l112-figure button:disabled{opacity:.43;cursor:not-allowed}
+.l112-figure button:focus-visible,.l112-figure input:focus-visible,.l112-figure select:focus-visible{outline:3px solid #86baf8;outline-offset:2px}
+.l112-diagram{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin:1rem 0}
+.l112-node{padding:.8rem 0;border-top:2px solid #80808060;display:grid;gap:.3rem}
+.l112-node.is-hypothetical{border-top:2px dashed #ba986b}
+.l112-node small{font-size:.66rem;letter-spacing:.06em;opacity:.75}
+.l112-node strong{font-size:.95rem}.l112-node span{font-size:.8rem;opacity:.8}
+.l112-edges{margin:1rem 0}.l112-edges>div{display:grid;grid-template-columns:minmax(9rem,1fr) minmax(9rem,1.1fr);gap:.3rem 1rem;padding:.65rem 0;border-bottom:1px solid #80808040}
+.l112-edges b,.l112-edges span{font-size:.81rem}.l112-edges small{grid-column:1/-1;opacity:.8;line-height:1.5}
+.l112-edges .remote{border-bottom:2px dashed #bc9b6e}
+.l112-analysis{padding:.8rem 1rem;border-left:3px solid #7a9fcb;margin:1rem 0;background:rgba(120,156,194,.065)}
+.l112-analysis strong{display:block;line-height:1.45;font-size:.91rem}.l112-analysis p{margin:.5rem 0;font-size:.84rem}
+.l112-analysis small{font-size:.72rem;letter-spacing:.03em;opacity:.8;display:block;margin:.2rem 0}
+.l112-fine{padding-left:1.1rem;font-size:.8rem;opacity:.8;line-height:1.65}
+.l112-truth{display:grid;gap:.4rem;border-top:1px dashed #80808075;padding-top:.9rem;margin:1.2rem 0 0;font-size:.79rem}
+.l112-truth strong{letter-spacing:.045em;font-size:.75rem}.l112-steps{padding:0;list-style:none;display:grid;gap:.1rem;margin:1rem 0}
+.l112-steps button{display:grid;grid-template-columns:2rem 1fr auto;align-items:center;gap:.8rem;text-align:left;width:100%;border:0;border-bottom:1px solid #80808045;border-radius:0}
+.l112-steps button[aria-current=step]{background:rgba(120,156,194,.14);font-weight:750}
+.l112-steps strong{font-size:.82rem}.l112-steps small{font-size:.73rem;opacity:.77;display:block}
+.l112-steps em{font-style:normal;opacity:.7;font-size:.7rem}.l112-step-no{font-size:.8rem;font-variant-numeric:tabular-nums}
+.l112-nav{display:flex;align-items:center;gap:1.1rem;justify-content:space-between;max-width:28rem;margin:1rem 0}
+.l112-checkboxes{display:flex;flex-direction:column;gap:.75rem;margin:1rem 0}
+.l112-checkboxes label{display:flex;gap:.6rem;align-items:flex-start;font-size:.87rem}.l112-figure input{accent-color:#719bca}
+.l112-prompt{margin:1.15rem 0;font-weight:650}
+.l112-answers{border:0;padding:0;display:grid;gap:.72rem;margin:.8rem 0 1rem}
+.l112-answers legend{margin-bottom:.7rem;font-size:.87rem;font-weight:650}
+.l112-answers label{display:flex;gap:.65rem;align-items:flex-start;font-size:.89rem;line-height:1.45}
+@media(max-width:710px){.l112-diagram,.l112-edges>div{grid-template-columns:1fr}.l112-steps em{grid-column:2}.l112-steps button{grid-template-columns:1.6rem 1fr}}
+
+.l112-inputs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;margin:1.2rem 0}
+.l112-inputs label{display:grid;gap:.3rem;font-size:.8rem}.l112-inputs input{max-width:100%;min-width:0;padding:.55rem;border:1px solid #929ba3;background:var(--surface,#26323a);color:inherit;border-radius:.35rem}
+.l112-inputs button{min-height:2.5rem;font-size:.8rem}
+.l112-matrix{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem;margin:1.2rem 0}
+.l112-matrix>div{padding:.85rem 0;border-top:2px solid #8a98aa80}.l112-matrix small{font-size:.67rem;letter-spacing:.07em;opacity:.7}
+.l112-matrix strong{font-size:.87rem;line-height:1.45;display:block;margin:.5rem 0}
+.l112-matrix p{font-size:.82rem;margin:.4rem 0;line-height:1.55}
+.l112-timeline{padding:0;margin:1rem 0;list-style:none;display:grid;gap:.1rem}
+.l112-timeline button{width:100%;display:grid;grid-template-columns:2rem 1.2fr 1fr;gap:.65rem;text-align:left;align-items:center;border:0;border-bottom:1px solid #80808045;border-radius:0}
+.l112-timeline button[aria-current=step]{background:rgba(120,156,194,.14)}
+.l112-timeline span strong,.l112-timeline span small{display:block;font-size:.82rem}
+.l112-timeline span small{opacity:.7}.l112-timeline em{font-size:.75rem;font-style:normal;opacity:.85}
+.l112-question{font-weight:650;margin:1rem 0}
+@media(max-width:780px){.l112-matrix{grid-template-columns:1fr}.l112-inputs{grid-template-columns:repeat(2,minmax(0,1fr))}.l112-timeline button{grid-template-columns:1.5rem 1fr}.l112-timeline em{grid-column:2}}
+
+.l112-actions{display:flex;gap:.55rem;flex-wrap:wrap;margin:1.1rem 0}
+.l112-actions button{font-size:.8rem;min-height:2.55rem}
+.l112-counts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:1.1rem 0}
+.l112-counts div{border-top:2px solid #8295a975;padding:.6rem 0}
+.l112-counts small{display:block;font-size:.7rem;opacity:.75;line-height:1.4}
+.l112-counts strong{display:block;font-size:1.2rem;font-variant-numeric:tabular-nums;margin:.4rem 0}
+.l112-history{list-style:none;padding:0;max-height:16rem;overflow:auto}
+.l112-history li{display:grid;grid-template-columns:1fr 1.7fr .7fr;align-items:center;gap:.5rem;padding:.45rem 0;border-bottom:1px solid #80808045;font-size:.76rem}
+.l112-history small{opacity:.7;text-align:right}.l112-history strong{font-size:.8rem}
+.l112-timeline button{grid-template-columns:2rem 1.4fr 1fr;overflow-wrap:anywhere}
+@media(max-width:780px){.l112-counts{grid-template-columns:repeat(2,minmax(0,1fr))}.l112-history li{grid-template-columns:1fr 1.5fr}.l112-history small{display:none}.l112-timeline button{grid-template-columns:1.5rem 1fr}.l112-timeline em{grid-column:2}}
