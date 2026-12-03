@@ -1,6 +1,6 @@
 # Lesson 1.1.12 — Repeated Commands and Duplicate Business Effects
 
-**Checkpoint stage:** Both Type A implementations merged; companion Java final documentary checkpoint post-merge verified; Academy exact implementation-merge CI requires independent confirmation before this history is finalized.  
+**Checkpoint status:** Both Type A implementations independently **MERGED** and **POST-MERGE VERIFIED**, with immutable Java and Academy source checks. This Academy documentary finalization is a separate PR subject to its own CI and post-merge confirmation.  
 **Authority:** Master Roadmap V1.0 / Cluster 1.1 blueprint V0.1 and structured source / Chapter 3 / Part 1.1.12. **Question:** Why can a command be received twice and what should remain unchanged?
 
 ## Authoritative baselines, source and immutable implementations
@@ -45,7 +45,7 @@ Academy [feature standard CI 47177963589](https://github.com/fasiltadesse22/dist
 
 **Transparent failure and repair:** [Initial feature desktop CI 47177661138](https://github.com/fasiltadesse22/distributed-systems-engineering-academy/actions/runs/47177661138) reported **76/77 passed** and one test-only text mismatch. The test expected uppercase “Step” inside a result region rendering “Selected step:”. The assertion was corrected to the real accessible explanation; no state model, Java business rule or test case was removed. Corrected feature standard and desktop checks both passed.
 
-Academy exact implementation-merge standard run [47178579660](https://github.com/fasiltadesse22/distributed-systems-engineering-academy/actions/runs/47178579660) and desktop [47178579814](https://github.com/fasiltadesse22/distributed-systems-engineering-academy/actions/runs/47178579814) must be independently checked before final documentary merge. The finalization branch must also pass its own tests and final main post-merge CI.
+Academy exact implementation-merge [standard CI 47178579660](https://github.com/fasiltadesse22/distributed-systems-engineering-academy/actions/runs/47178579660) **PASSED 119/119 Vitest** and source/coverage/governance, TypeScript and build; [desktop Chromium CI 47178579814](https://github.com/fasiltadesse22/distributed-systems-engineering-academy/actions/runs/47178579814) **PASSED 77/77 desktop tests**, on immutable Academy implementation-merge SHA `482582faf4d31caa0fbce8fa2a4abd0ed1ff87c3`. The documentary finalization PR must independently pass standard/desktop CI, merge, then verify final main.
 
 ## Known limits, preserved decisions and readiness
 
