@@ -15,6 +15,7 @@ import manuscript8 from '../../content/lessons/1.1.8.md?raw';
 import manuscript9 from '../../content/lessons/1.1.9.md?raw';
 import manuscript10 from '../../content/lessons/1.1.10.md?raw';
 import manuscript11 from '../../content/lessons/1.1.11.md?raw';
+import manuscript12 from '../../content/lessons/1.1.12.md?raw';
 
 export type TopicAnchor = {readonly id:string;readonly heading:string;readonly nav:string;readonly legacySection?:number};
 export type LabAnchor = {readonly id:string;readonly topicId:string;readonly marker:string;readonly label:string;readonly legacyAfterBlock:number};
@@ -1990,6 +1991,324 @@ export const authoredLessonRegistry = {
     "topicId": "commit-to-the-most-defensible-invariant-claim",
     "marker": "The prediction-before-reveal lab provides",
     "label": "Predict invariant scope and diagnose overbroad guarantees",
+    "legacyAfterBlock": 1
+  }
+]
+ },
+ '1.1.12': {
+  id:'1.1.12',chapter:'C3',manuscript:manuscript12,
+  componentPath:'./lesson1112/Lesson1112.tsx',
+  topics:[
+  {
+    "id": "two-identical-looking-receipts-do-not-prove-two-charges",
+    "heading": "Orient — Two identical-looking receipts do not prove two charges",
+    "nav": "Two identical-looking receipts do not prove two charges",
+    "legacySection": 1
+  },
+  {
+    "id": "scope-contract-and-prerequisites-from-the-authoritative-blueprint",
+    "heading": "Orient — Scope contract and prerequisites from the authoritative blueprint",
+    "nav": "Scope contract and prerequisites from the authoritative blueprint",
+    "legacySection": 2
+  },
+  {
+    "id": "five-identities-that-engineers-incorrectly-collapse",
+    "heading": "Understand — Five identities that engineers incorrectly collapse",
+    "nav": "Five identities that engineers incorrectly collapse",
+    "legacySection": 3
+  },
+  {
+    "id": "a-duplicate-request-command-state-change-event-and-external-effect-are-different",
+    "heading": "Understand — A duplicate request, command, state change, event and external effect are different",
+    "nav": "A duplicate request, command, state change, event and external effect are different",
+    "legacySection": 4
+  },
+  {
+    "id": "idempotency-is-a-semantic-property-of-an-operation",
+    "heading": "Understand — Idempotency is a semantic property of an operation",
+    "nav": "Idempotency is a semantic property of an operation",
+    "legacySection": 5
+  },
+  {
+    "id": "at-most-once-at-least-once-and-exactly-once-are-not-interchangeable",
+    "heading": "Understand — At-most-once, at-least-once and exactly-once are not interchangeable",
+    "nav": "At-most-once, at-least-once and exactly-once are not interchangeable",
+    "legacySection": 6
+  },
+  {
+    "id": "response-loss-creates-uncertainty-not-proof-of-failure",
+    "heading": "Understand — Response loss creates uncertainty, not proof of failure",
+    "nav": "Response loss creates uncertainty, not proof of failure",
+    "legacySection": 7
+  },
+  {
+    "id": "a-deduplication-key-needs-a-credible-scope",
+    "heading": "Understand — A deduplication key needs a credible scope",
+    "nav": "A deduplication key needs a credible scope",
+    "legacySection": 8
+  },
+  {
+    "id": "same-key-with-different-payload-must-not-silently-substitute-intent",
+    "heading": "Understand — Same key with different payload must not silently substitute intent",
+    "nav": "Same key with different payload must not silently substitute intent",
+    "legacySection": 9
+  },
+  {
+    "id": "payload-equality-does-not-prove-two-requests-have-the-same-business-intent",
+    "heading": "Understand — Payload equality does not prove two requests have the same business intent",
+    "nav": "Payload equality does not prove two requests have the same business intent",
+    "legacySection": 10
+  },
+  {
+    "id": "key-retention-and-expiration-are-domain-decisions-not-cache-trivia",
+    "heading": "Understand — Key retention and expiration are domain decisions, not cache trivia",
+    "nav": "Key retention and expiration are domain decisions, not cache trivia",
+    "legacySection": 11
+  },
+  {
+    "id": "first-replayed-conflicted-and-response-lost-are-distinct-outcomes",
+    "heading": "Understand — First, replayed, conflicted and response-lost are distinct outcomes",
+    "nav": "First, replayed, conflicted and response-lost are distinct outcomes",
+    "legacySection": 12
+  },
+  {
+    "id": "a-rejection-can-be-replayed-without-being-treated-as-a-success",
+    "heading": "Understand — A rejection can be replayed without being treated as a success",
+    "nav": "A rejection can be replayed without being treated as a success",
+    "legacySection": 13
+  },
+  {
+    "id": "the-real-place-order-path-intentionally-remains-non-idempotent",
+    "heading": "Understand — The real Place Order path intentionally remains non-idempotent",
+    "nav": "The real Place Order path intentionally remains non-idempotent",
+    "legacySection": 14
+  },
+  {
+    "id": "merchant-accept-same-key-new-key-and-source-authority",
+    "heading": "Understand — Merchant Accept: same key, new key and source authority",
+    "nav": "Merchant Accept: same key, new key and source authority",
+    "legacySection": 15
+  },
+  {
+    "id": "payment-submit-and-an-additional-paymentattempt-are-distinct-from-double-capture",
+    "heading": "Understand — Payment Submit and an additional PaymentAttempt are distinct from double capture",
+    "nav": "Payment Submit and an additional PaymentAttempt are distinct from double capture",
+    "legacySection": 16
+  },
+  {
+    "id": "provider-callback-repetitions-and-a-later-independent-observation",
+    "heading": "Understand — Provider callback repetitions and a later independent observation",
+    "nav": "Provider callback repetitions and a later independent observation",
+    "legacySection": 17
+  },
+  {
+    "id": "cancellation-request-replay-versus-a-second-cancellation-request",
+    "heading": "Understand — Cancellation request replay versus a second cancellation request",
+    "nav": "Cancellation request replay versus a second cancellation request",
+    "legacySection": 18
+  },
+  {
+    "id": "refund-initiation-is-not-settlement-and-replay-does-not-erase-liability",
+    "heading": "Understand — Refund initiation is not settlement and replay does not erase liability",
+    "nav": "Refund initiation is not settlement and replay does not erase liability",
+    "legacySection": 19
+  },
+  {
+    "id": "the-command-result-ledger-is-not-the-business-transaction-log",
+    "heading": "Understand — The command-result ledger is not the business transaction log",
+    "nav": "The command-result ledger is not the business transaction log",
+    "legacySection": 20
+  },
+  {
+    "id": "why-the-map-uses-one-atomic-compute-rather-than-check-then-insert",
+    "heading": "Understand — Why the map uses one atomic compute rather than check then insert",
+    "nav": "Why the map uses one atomic compute rather than check then insert",
+    "legacySection": 21
+  },
+  {
+    "id": "a-replayed-response-and-a-current-state-response-are-not-equivalent",
+    "heading": "Understand — A replayed response and a current-state response are not equivalent",
+    "nav": "A replayed response and a current-state response are not equivalent",
+    "legacySection": 22
+  },
+  {
+    "id": "two-distinct-command-ids-can-still-represent-one-accidental-retry",
+    "heading": "Understand — Two distinct command IDs can still represent one accidental retry",
+    "nav": "Two distinct command IDs can still represent one accidental retry",
+    "legacySection": 23
+  },
+  {
+    "id": "two-keys-can-race-for-the-same-business-resource-without-being-duplicates",
+    "heading": "Understand — Two keys can race for the same business resource without being duplicates",
+    "nav": "Two keys can race for the same business resource without being duplicates",
+    "legacySection": 24
+  },
+  {
+    "id": "losing-a-receipt-map-is-different-from-rolling-back-an-effect",
+    "heading": "Understand — Losing a receipt map is different from rolling back an effect",
+    "nav": "Losing a receipt map is different from rolling back an effect",
+    "legacySection": 25
+  },
+  {
+    "id": "a-new-local-key-may-be-rejected-even-when-the-old-result-was-successful",
+    "heading": "Understand — A new local key may be rejected even when the old result was successful",
+    "nav": "A new local key may be rejected even when the old result was successful",
+    "legacySection": 26
+  },
+  {
+    "id": "a-lost-reply-can-hide-a-locally-rejected-decision-too",
+    "heading": "Understand — A lost reply can hide a locally rejected decision too",
+    "nav": "A lost reply can hide a locally rejected decision too",
+    "legacySection": 27
+  },
+  {
+    "id": "security-a-replay-cache-can-expose-another-user-s-answer",
+    "heading": "Understand — Security: a replay cache can expose another user's answer",
+    "nav": "Security: a replay cache can expose another user's answer",
+    "legacySection": 28
+  },
+  {
+    "id": "canonical-payloads-are-harder-than-string-comparison",
+    "heading": "Understand — Canonical payloads are harder than string comparison",
+    "nav": "Canonical payloads are harder than string comparison",
+    "legacySection": 29
+  },
+  {
+    "id": "the-missing-in-progress-and-unknown-outcome-states",
+    "heading": "Understand — The missing IN_PROGRESS and UNKNOWN outcome states",
+    "nav": "The missing IN_PROGRESS and UNKNOWN outcome states",
+    "legacySection": 30
+  },
+  {
+    "id": "why-storing-the-replay-response-with-a-business-effect-matters",
+    "heading": "Understand — Why storing the replay response with a business effect matters",
+    "nav": "Why storing the replay response with a business effect matters",
+    "legacySection": 31
+  },
+  {
+    "id": "transport-retry-policies-can-amplify-duplicate-effects",
+    "heading": "Understand — Transport retry policies can amplify duplicate effects",
+    "nav": "Transport retry policies can amplify duplicate effects",
+    "legacySection": 32
+  },
+  {
+    "id": "two-receipts-work-backwards-from-authoritative-identities",
+    "heading": "Diagnose — Two receipts: work backwards from authoritative identities",
+    "nav": "Two receipts: work backwards from authoritative identities",
+    "legacySection": 33
+  },
+  {
+    "id": "why-duplicated-notifications-may-conceal-a-single-authoritative-effect",
+    "heading": "Diagnose — Why duplicated notifications may conceal a single authoritative effect",
+    "nav": "Why duplicated notifications may conceal a single authoritative effect",
+    "legacySection": 34
+  },
+  {
+    "id": "read-the-exact-new-localcommandreplayservice-control-flow",
+    "heading": "Engineer — Read the exact new LocalCommandReplayService control flow",
+    "nav": "Read the exact new LocalCommandReplayService control flow",
+    "legacySection": 35
+  },
+  {
+    "id": "read-the-13-new-spring-junit-counterexamples-by-guarantee",
+    "heading": "Engineer — Read the 13 new Spring JUnit counterexamples by guarantee",
+    "nav": "Read the 13 new Spring JUnit counterexamples by guarantee",
+    "legacySection": 36
+  },
+  {
+    "id": "do-not-confuse-local-replay-with-a-safe-real-payment-integration",
+    "heading": "Engineer — Do not confuse local replay with a safe real payment integration",
+    "nav": "Do not confuse local replay with a safe real payment integration",
+    "legacySection": 37
+  },
+  {
+    "id": "make-repeated-commands-and-effect-counts-visible",
+    "heading": "Explore — Make repeated commands and effect counts visible",
+    "nav": "Make repeated commands and effect counts visible",
+    "legacySection": 38
+  },
+  {
+    "id": "reconstruct-a-retry-across-the-lost-response-window",
+    "heading": "Explore — Reconstruct a retry across the lost-response window",
+    "nav": "Reconstruct a retry across the lost-response window",
+    "legacySection": 39
+  },
+  {
+    "id": "compare-semantics-for-place-accept-pay-cancel-and-refund",
+    "heading": "Explore — Compare semantics for place, accept, pay, cancel and refund",
+    "nav": "Compare semantics for place, accept, pay, cancel and refund",
+    "legacySection": 40
+  },
+  {
+    "id": "separate-the-four-kinds-of-duplication-before-revealing-an-answer",
+    "heading": "Predict — Separate the four kinds of duplication before revealing an answer",
+    "nav": "Separate the four kinds of duplication before revealing an answer",
+    "legacySection": 41
+  },
+  {
+    "id": "the-evidence-hierarchy-from-model-to-actual-runtime",
+    "heading": "Verify — The evidence hierarchy, from model to actual runtime",
+    "nav": "The evidence hierarchy, from model to actual runtime",
+    "legacySection": 42
+  },
+  {
+    "id": "a-failure-matrix-makes-every-unsupported-guarantee-explicit",
+    "heading": "Verify — A failure matrix makes every unsupported guarantee explicit",
+    "nav": "A failure matrix makes every unsupported guarantee explicit",
+    "legacySection": 43
+  },
+  {
+    "id": "staff-level-defense-of-the-local-replay-design",
+    "heading": "Diagnose — Staff-level defense of the local replay design",
+    "nav": "Staff-level defense of the local replay design",
+    "legacySection": 44
+  },
+  {
+    "id": "idempotency-does-not-replace-state-guards-or-source-verification",
+    "heading": "Defend — Idempotency does not replace state guards or source verification",
+    "nav": "Idempotency does not replace state guards or source verification",
+    "legacySection": 45
+  },
+  {
+    "id": "transfer-the-identity-model-to-banking-booking-and-inventory",
+    "heading": "Retain — Transfer the identity model to banking, booking and inventory",
+    "nav": "Transfer the identity model to banking, booking and inventory",
+    "legacySection": 46
+  },
+  {
+    "id": "active-recall-counterexample-generation-and-mastery-gate",
+    "heading": "Retain — Active recall, counterexample generation and mastery gate",
+    "nav": "Active recall, counterexample generation and mastery gate",
+    "legacySection": 47
+  }
+],
+  labs:[
+  {
+    "id": "lab-scoped-command-ledger",
+    "topicId": "make-repeated-commands-and-effect-counts-visible",
+    "marker": "In the duplicate-command ledger lab, choose",
+    "label": "Scoped command reception ledger and local effect counters",
+    "legacyAfterBlock": 1
+  },
+  {
+    "id": "lab-reply-loss-timeline",
+    "topicId": "reconstruct-a-retry-across-the-lost-response-window",
+    "marker": "The retry timeline laboratory models",
+    "label": "Lost-response retry chronology with distinct request and command IDs",
+    "legacyAfterBlock": 1
+  },
+  {
+    "id": "lab-five-command-families",
+    "topicId": "compare-semantics-for-place-accept-pay-cancel-and-refund",
+    "marker": "The command-family semantics explorer lets",
+    "label": "Five command families and source-owned repeat semantics",
+    "legacyAfterBlock": 1
+  },
+  {
+    "id": "lab-duplicate-prediction",
+    "topicId": "separate-the-four-kinds-of-duplication-before-revealing-an-answer",
+    "marker": "The prediction-before-reveal practice asks",
+    "label": "Prediction-first duplicate effect and identity challenge",
     "legacyAfterBlock": 1
   }
 ]
