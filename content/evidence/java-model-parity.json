@@ -259,5 +259,32 @@
         "Commercial POL-01–POL-10 remain unresolved"
       ]
     }
+  ],
+  "commandReplay": [
+    {
+      "id": "lesson112-scoped-command-replay",
+      "lesson": "1.1.12",
+      "classification": "executed_one_jvm_spring_classroom_reception_only",
+      "javaCommit": "7079ee86dbf1498ad8ea1125d70f2e91b4acb9ba",
+      "javaRun": "https://github.com/fasiltadesse22/food-ordering-platform-new/actions/runs/47176510368",
+      "sourcePaths": [
+        "src/main/java/com/academy/foodordering/application/simulation/LocalCommandReplayService.java",
+        "src/main/java/com/academy/foodordering/application/simulation/LocalCompositionSimulation.java",
+        "docs/engineering/LESSON_1_1_12_LOCAL_COMMAND_REPLAY_CONTRACT.md"
+      ],
+      "testPaths": [
+        "src/test/java/com/academy/foodordering/application/simulation/LocalCommandReplayServiceTest.java",
+        "src/test/java/com/academy/foodordering/application/PlaceOrderDecisionTest.java"
+      ],
+      "limitations": [
+        "Same scoped key and exact Java Command only, in one JVM",
+        "CallerScope unauthenticated and only a classroom label",
+        "Direct POST /api/orders unchanged and may create two distinct orders",
+        "Loss of receipt map breaks response replay",
+        "Response loss after local teaching decision is a simulation, not actual transport/provider fault",
+        "No SQL durability, authenticated payment/merchant source, provider operation key or cross-instance effect guarantee",
+        "POL-01–POL-10 including POL-08 unresolved"
+      ]
+    }
   ]
 }
