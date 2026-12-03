@@ -1291,6 +1291,172 @@
       "evidenceClass": "java_local_domain_and_application_invariants",
       "evidenceNotes": "Java 1.1.11 implementation ccd59f7806e7d4c14dedd05c652d6dadad57c173 and post-merge CI 46887542352; 89 local JUnit, no SQL, merchant/payment or cross-JVM guarantee; POL-01–POL-10 unresolved. React race models may be counterfactual.",
       "reviewStatus": "expert_content_review_required"
+    },
+    {
+      "lessonId": "1.1.12",
+      "blueprintMode": "A",
+      "requirements": [
+        {
+          "blueprintField": "outcomes",
+          "topicIds": [
+            "scope-contract-and-prerequisites-from-the-authoritative-blueprint",
+            "five-identities-that-engineers-incorrectly-collapse",
+            "idempotency-is-a-semantic-property-of-an-operation",
+            "same-key-with-different-payload-must-not-silently-substitute-intent",
+            "the-real-place-order-path-intentionally-remains-non-idempotent",
+            "merchant-accept-same-key-new-key-and-source-authority",
+            "payment-submit-and-an-additional-paymentattempt-are-distinct-from-double-capture",
+            "cancellation-request-replay-versus-a-second-cancellation-request",
+            "refund-initiation-is-not-settlement-and-replay-does-not-erase-liability",
+            "compare-semantics-for-place-accept-pay-cancel-and-refund",
+            "active-recall-counterexample-generation-and-mastery-gate"
+          ],
+          "verification": "src/lessons/lesson1112/lesson.test.ts",
+          "structuralOnly": true
+        },
+        {
+          "blueprintField": "prerequisites",
+          "topicIds": [
+            "two-identical-looking-receipts-do-not-prove-two-charges",
+            "scope-contract-and-prerequisites-from-the-authoritative-blueprint",
+            "idempotency-is-a-semantic-property-of-an-operation",
+            "response-loss-creates-uncertainty-not-proof-of-failure"
+          ],
+          "verification": "src/lessons/lesson1112/lesson.test.ts",
+          "structuralOnly": true
+        },
+        {
+          "blueprintField": "scope",
+          "topicIds": [
+            "five-identities-that-engineers-incorrectly-collapse",
+            "a-duplicate-request-command-state-change-event-and-external-effect-are-different",
+            "idempotency-is-a-semantic-property-of-an-operation",
+            "at-most-once-at-least-once-and-exactly-once-are-not-interchangeable",
+            "response-loss-creates-uncertainty-not-proof-of-failure",
+            "a-deduplication-key-needs-a-credible-scope",
+            "same-key-with-different-payload-must-not-silently-substitute-intent",
+            "payload-equality-does-not-prove-two-requests-have-the-same-business-intent",
+            "key-retention-and-expiration-are-domain-decisions-not-cache-trivia",
+            "first-replayed-conflicted-and-response-lost-are-distinct-outcomes",
+            "two-distinct-command-ids-can-still-represent-one-accidental-retry",
+            "losing-a-receipt-map-is-different-from-rolling-back-an-effect",
+            "the-missing-in-progress-and-unknown-outcome-states",
+            "transport-retry-policies-can-amplify-duplicate-effects"
+          ],
+          "verification": "src/lessons/lesson1112/lesson.test.ts",
+          "structuralOnly": true
+        },
+        {
+          "blueprintField": "mechanisms",
+          "topicIds": [
+            "first-replayed-conflicted-and-response-lost-are-distinct-outcomes",
+            "a-rejection-can-be-replayed-without-being-treated-as-a-success",
+            "provider-callback-repetitions-and-a-later-independent-observation",
+            "the-command-result-ledger-is-not-the-business-transaction-log",
+            "why-the-map-uses-one-atomic-compute-rather-than-check-then-insert",
+            "two-keys-can-race-for-the-same-business-resource-without-being-duplicates",
+            "a-new-local-key-may-be-rejected-even-when-the-old-result-was-successful",
+            "a-lost-reply-can-hide-a-locally-rejected-decision-too",
+            "read-the-exact-new-localcommandreplayservice-control-flow",
+            "make-repeated-commands-and-effect-counts-visible",
+            "reconstruct-a-retry-across-the-lost-response-window"
+          ],
+          "verification": "src/lessons/lesson1112/lesson.test.ts",
+          "structuralOnly": true
+        },
+        {
+          "blueprintField": "visuals",
+          "topicIds": [
+            "make-repeated-commands-and-effect-counts-visible",
+            "reconstruct-a-retry-across-the-lost-response-window",
+            "compare-semantics-for-place-accept-pay-cancel-and-refund",
+            "separate-the-four-kinds-of-duplication-before-revealing-an-answer"
+          ],
+          "verification": "src/lessons/lesson1112/lesson.test.ts",
+          "structuralOnly": true
+        },
+        {
+          "blueprintField": "examples",
+          "topicIds": [
+            "two-identical-looking-receipts-do-not-prove-two-charges",
+            "the-real-place-order-path-intentionally-remains-non-idempotent",
+            "merchant-accept-same-key-new-key-and-source-authority",
+            "payment-submit-and-an-additional-paymentattempt-are-distinct-from-double-capture",
+            "provider-callback-repetitions-and-a-later-independent-observation",
+            "cancellation-request-replay-versus-a-second-cancellation-request",
+            "refund-initiation-is-not-settlement-and-replay-does-not-erase-liability",
+            "two-receipts-work-backwards-from-authoritative-identities"
+          ],
+          "verification": "src/lessons/lesson1112/lesson.test.ts",
+          "structuralOnly": true
+        },
+        {
+          "blueprintField": "project",
+          "topicIds": [
+            "the-command-result-ledger-is-not-the-business-transaction-log",
+            "why-the-map-uses-one-atomic-compute-rather-than-check-then-insert",
+            "read-the-exact-new-localcommandreplayservice-control-flow",
+            "read-the-13-new-spring-junit-counterexamples-by-guarantee",
+            "do-not-confuse-local-replay-with-a-safe-real-payment-integration"
+          ],
+          "verification": "src/lessons/lesson1112/lesson.test.ts",
+          "structuralOnly": true
+        },
+        {
+          "blueprintField": "experiments",
+          "topicIds": [
+            "response-loss-creates-uncertainty-not-proof-of-failure",
+            "same-key-with-different-payload-must-not-silently-substitute-intent",
+            "a-rejection-can-be-replayed-without-being-treated-as-a-success",
+            "two-keys-can-race-for-the-same-business-resource-without-being-duplicates",
+            "losing-a-receipt-map-is-different-from-rolling-back-an-effect",
+            "a-lost-reply-can-hide-a-locally-rejected-decision-too",
+            "read-the-exact-new-localcommandreplayservice-control-flow",
+            "read-the-13-new-spring-junit-counterexamples-by-guarantee",
+            "make-repeated-commands-and-effect-counts-visible",
+            "reconstruct-a-retry-across-the-lost-response-window",
+            "a-failure-matrix-makes-every-unsupported-guarantee-explicit"
+          ],
+          "verification": "src/lessons/lesson1112/lesson.test.ts",
+          "structuralOnly": true
+        },
+        {
+          "blueprintField": "diagnosis",
+          "topicIds": [
+            "two-receipts-work-backwards-from-authoritative-identities",
+            "why-duplicated-notifications-may-conceal-a-single-authoritative-effect",
+            "staff-level-defense-of-the-local-replay-design"
+          ],
+          "verification": "src/lessons/lesson1112/lesson.test.ts",
+          "structuralOnly": true
+        },
+        {
+          "blueprintField": "mastery",
+          "topicIds": [
+            "staff-level-defense-of-the-local-replay-design",
+            "idempotency-does-not-replace-state-guards-or-source-verification",
+            "active-recall-counterexample-generation-and-mastery-gate"
+          ],
+          "verification": "src/lessons/lesson1112/lesson.test.ts",
+          "structuralOnly": true
+        },
+        {
+          "blueprintField": "transfer",
+          "topicIds": [
+            "security-a-replay-cache-can-expose-another-user-s-answer",
+            "canonical-payloads-are-harder-than-string-comparison",
+            "staff-level-defense-of-the-local-replay-design",
+            "transfer-the-identity-model-to-banking-booking-and-inventory"
+          ],
+          "verification": "src/lessons/lesson1112/lesson.test.ts",
+          "structuralOnly": true
+        }
+      ],
+      "manuscript": "content/lessons/1.1.12.md",
+      "browserTest": "e2e/lesson1112.spec.ts",
+      "evidenceClass": "java_one_jvm_classroom_command_replay",
+      "evidenceNotes": "Actual Java implementation 7079ee86dbf1498ad8ea1125d70f2e91b4acb9ba; post-merge CI 47176510368 ran 102 JUnit and HTTP smoke. NO real HTTP idempotency, durable receipt, authenticated actor, bank/merchant integration or distributed guarantee. POL-08 unresolved.",
+      "reviewStatus": "expert_content_review_required"
     }
   ]
 }
